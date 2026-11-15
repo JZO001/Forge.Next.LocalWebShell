@@ -32,6 +32,7 @@
 | 2026-11-11 | `net11.0` target: Linux check, with `-InstallXdgUtils` | Docker Desktop, `sdk:11.0` (Ubuntu 26.04) + ASP.NET Core 10.0.15 | 141/141 on net10.0 and on net11.0; the sample's decisions as before (root, no graphical session, no `xdg-open`, `xdg-open` started); HTTP flow 401 / admitted / 200 / 400; PASS |
 | 2026-11-11 | `net11.0` target: Linux desktop check (`-Desktop`) | Docker Desktop, `sdk:11.0` (Ubuntu 26.04) + ASP.NET Core 10.0.15, Xvfb, Firefox 160.0 | `xdg-open` started Firefox with the launch link (through `x-www-browser`); Firefox's window: "Forge.Next.LocalWebShell sample — Mozilla Firefox"; PASS. Firefox again warned about its sandbox's user namespace, and ran. |
 | 2026-11-11 | `net11.0` target: Release build | Windows 11 | `artifacts/Forge.Next.LocalWebShell.1.1.0.nupkg`: version 1.1.0, the four targets (`lib/net8.0` to `lib/net11.0`), README with the `net11.0` row and note, and icon. `tools/BrowserCheck` was not run again: the sample and the gate did not change. |
+| 2026-11-11 | The new icon: Release build with `PackageOutputPath` in a temporary folder; `artifacts/` untouched | Windows 11, SDK 11.0.100 | 0 warnings; the package's `logo.png` is the new 128 × 128 mark, named as the icon in the `.nuspec` |
 
 ## Not verified yet
 

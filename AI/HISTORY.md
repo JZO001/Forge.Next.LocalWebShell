@@ -133,3 +133,11 @@ Zoltán added `net11.0` to the package's targets, in 1.1.0, before it was publis
 Zoltán clarified the 2026-11-08 rule in `CLAUDE.md`: it bans the names of the products, repositories and internal
 decisions of the projects that use, or will use, this package. The other `Forge.*` projects may be named, and so may the
 libraries and tools the package uses or documents, the `Microsoft.*` libraries among them.
+
+## 2026-11-11 – The package icon: the Forge mark
+
+Zoltán chose a new icon for the Forge packages: the Forge mark, a hexagon with a smaller, filled hexagon inside, the two
+joined by three lines, on a dark rounded tile, so it reads on a light and on a dark ground. `logo.png` is now this mark,
+128 by 128 pixels (NuGet's advice), in place of the earlier logo, which looked much like the Jedi Order's emblem
+(Lucasfilm), a trademark risk. The project packs `logo.png` as before. The published versions keep the old icon; the
+next version carries the new one.

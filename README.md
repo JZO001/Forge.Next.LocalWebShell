@@ -1,5 +1,9 @@
 # Forge.Next.LocalWebShell
 
+> **Your browser. Your desktop UI. No WebView2.**
+>
+> Secure, lightweight, cross-platform local web hosting for .NET applications.
+
 **Run an ASP.NET Core app (for example Blazor Server) as a local tool in the user's own browser, safely, without
 WebView2.**
 
@@ -22,6 +26,7 @@ no Edge requirement.
 
 - [Why this package exists](#why-this-package-exists)
 - [What it does](#what-it-does)
+- [Use cases](#use-cases)
 - [Installation](#installation)
 - [Changes in 1.1.0](#changes-in-110)
 - [Requirements](#requirements)
@@ -78,6 +83,20 @@ apply to WebSockets). This package closes those holes with a few lines of setup.
 | A browser in the terminal | On Linux, without a graphical session (`DISPLAY`, `WAYLAND_DISPLAY`) nothing is opened, so `xdg-open` cannot start a text browser in the console. The link is printed instead. |
 | Port conflicts | Port `0` (default): the operating system picks a free port, so nothing collides and nothing has to be asked. A fixed port is possible; if it is taken, a typed error comes back. |
 | Several instances | Each instance has its own port, token and cookie (the cookie name contains the port), so they do not lock each other out. |
+
+## Use cases
+
+Forge.Next.LocalWebShell is designed for developers who want to:
+
+- Build cross-platform desktop applications using ASP.NET Core and Blazor Server.
+- Create desktop-like experiences without WebView2 or embedded browser dependencies.
+- Replace traditional WinForms and WPF user interfaces with browser-based UIs.
+- Build secure localhost web applications and local administration tools.
+- Add browser-based configuration interfaces to .NET console applications.
+- Host local dashboards and developer tools using Kestrel.
+- Protect local web applications against unauthorized access and DNS rebinding attacks.
+- Launch browser-based tools from elevated Windows applications without elevating the browser itself.
+- Deploy local web applications across Windows, Linux and macOS.
 
 ## Installation
 

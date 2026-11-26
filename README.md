@@ -64,6 +64,7 @@ no Edge requirement.
 - [What it does not protect against](#what-it-does-not-protect-against)
 - [API reference](#api-reference)
 - [Keywords](#keywords)
+- [Support the Project](#support-the-project)
 - [License](#license)
 
 ---
@@ -635,6 +636,24 @@ alternative, browser-based UI without WebView2, default browser launcher, loopba
 localhost security, launch token, session cookie, DNS rebinding protection, Host header validation,
 SameSite cookies, dynamic port allocation, non-elevated browser launch, local application security,
 console application UI.
+
+---
+
+## Support the Project
+
+**Forge.Next.LocalWebShell** is developed and maintained independently and provided free of charge.
+
+If this library saves you development time, helps your business, or makes your daily work easier, please consider giving the repository a ⭐ on GitHub.
+
+- ⭐ [Star the repository](https://github.com/JZO001/Forge.Next.LocalWebShell/stargazers)
+- 💬 Share your feedback and experiences
+- 🐛 [Report bugs and suggest improvements](https://github.com/JZO001/Forge.Next.LocalWebShell/issues)
+- 📢 Recommend the library to other developers
+- ☕ Consider sponsoring its continued development
+
+Even a simple GitHub star is a meaningful way to say thank you.
+
+**Open source is free to use, but it is not free to create and maintain.**
 
 ---
 

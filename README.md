@@ -1,8 +1,24 @@
 # Forge.Next.LocalWebShell
 
-> **Your browser. Your desktop UI. No WebView2.**
->
-> Secure, lightweight, cross-platform local web hosting for .NET applications.
+**Your browser. Your desktop UI. No WebView2.**
+
+[![.NET 8](https://img.shields.io/badge/.NET-8-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![.NET 9](https://img.shields.io/badge/.NET-9-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![.NET 11](https://img.shields.io/badge/.NET-11-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![C#](https://img.shields.io/badge/Language-C%23-239120?style=flat)](https://learn.microsoft.com/dotnet/csharp/)
+
+[![NuGet version](https://img.shields.io/nuget/v/Forge.Next.LocalWebShell?style=flat&logo=nuget&logoColor=white)](https://www.nuget.org/packages/Forge.Next.LocalWebShell)
+[![NuGet downloads](https://img.shields.io/nuget/dt/Forge.Next.LocalWebShell?style=flat&logo=nuget&logoColor=white)](https://www.nuget.org/packages/Forge.Next.LocalWebShell)
+[![License](https://img.shields.io/github/license/JZO001/Forge.Next.LocalWebShell?style=flat)](https://github.com/JZO001/Forge.Next.LocalWebShell)
+[![GitHub stars](https://img.shields.io/github/stars/JZO001/Forge.Next.LocalWebShell?style=flat&logo=github)](https://github.com/JZO001/Forge.Next.LocalWebShell/stargazers)
+
+[![ErrorOr Integration](https://img.shields.io/badge/ErrorOr-Integration-E67E22?style=flat)](https://github.com/amantinband/error-or)
+[![Web host ASP.NET Core](https://img.shields.io/badge/Web_host-ASP.NET_Core-555555?style=flat)](https://learn.microsoft.com/aspnet/core/)
+[![UI Blazor Server](https://img.shields.io/badge/UI-Blazor_Server-555555?style=flat)](https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor)
+[![Browser No WebView2](https://img.shields.io/badge/Browser-No_WebView2-555555?style=flat)](https://github.com/JZO001/Forge.Next.LocalWebShell)
+
+Secure, lightweight, cross-platform local web hosting for .NET applications.
 
 **Run an ASP.NET Core app (for example Blazor Server) as a local tool in the user's own browser, safely, without
 WebView2.**
@@ -47,6 +63,7 @@ no Edge requirement.
 - [Moving an existing local shell to this package](#moving-an-existing-local-shell-to-this-package)
 - [What it does not protect against](#what-it-does-not-protect-against)
 - [API reference](#api-reference)
+- [Keywords](#keywords)
 - [License](#license)
 
 ---
@@ -605,6 +622,19 @@ HTML-encoded on the page).
 ### `ErrorCodes`
 
 `PortInUse`, `NotLoopback`, `NoAddress`, `BrowserNotOpened` (string constants, `LocalWebShell.*`).
+
+---
+
+## Keywords
+
+Forge Patterns and Practices, Forge.Next, C#, .NET, .NET 8, .NET 9, .NET 10, .NET 11, NuGet package,
+ErrorOr, result pattern, result-based error handling, functional error handling, local web hosting,
+local web application, desktop web UI, browser-based desktop application, ASP.NET Core, Kestrel,
+Blazor Server, local admin tools, cross-platform .NET applications, Windows, Linux, macOS, WebView2
+alternative, browser-based UI without WebView2, default browser launcher, loopback-only hosting,
+localhost security, launch token, session cookie, DNS rebinding protection, Host header validation,
+SameSite cookies, dynamic port allocation, non-elevated browser launch, local application security,
+console application UI.
 
 ---
 
